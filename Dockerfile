@@ -2,7 +2,7 @@ FROM golang:1.26.3-trixie AS build
 
 WORKDIR /build
 COPY . .
-RUN go build -trimpath -ldflags="-s -w" -o example-go-scratch-container .
+RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o example-go-scratch-container .
 
 FROM scratch
 

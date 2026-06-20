@@ -4,6 +4,7 @@ import (
 	"fmt"
 	"net/http"
 	"time"
+	_ "time/tzdata"
 )
 
 func main() {
